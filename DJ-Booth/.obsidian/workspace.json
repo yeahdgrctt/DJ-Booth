@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DJ-Booth/Untitled.md",
+                "file": "DJ-Booth/John.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Untitled"
+              "title": "John"
             }
           }
         ]
@@ -220,7 +220,7 @@
   },
   "active": "d5a96049bc994d84",
   "lastOpenFiles": [
-    "DJ-Booth/Untitled.md",
+    "DJ-Booth/John.md",
     "DJ-Booth",
     "DJ-Booth",
     "PCB tutorial journal.md",
