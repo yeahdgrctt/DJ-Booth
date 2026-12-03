@@ -44,6 +44,7 @@ Things to think about when choosing components
 	- Maximum voltage
 	- Voltage that can be put on the gate
 	- Gate threshold - the voltage needed to open the gate 'G'
+	- ![[Screenshot 2026-12-01 231330.png]]
 - Drain source on resistance is the resistance between the D and S.
 
 
