@@ -56,6 +56,7 @@ Things to think about when choosing components
 # Net-label
 - This is to connect to lines across the schematic without drawing a super long line.
 - Useful for keeping schematic organized and nice.
+# I^
 
 
 
