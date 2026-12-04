@@ -49,7 +49,7 @@ Things to think about when choosing components
 # Connector
 - Connects PCB's
 # Microcontroller
-
+- To
 
 
 
