@@ -50,7 +50,7 @@ Things to think about when choosing components
 - Connects PCB's
 # Microcontroller
 - To control the brightness of the LED 
-- Need PDM moderation
+- Need PWM moderation
 
 
 
