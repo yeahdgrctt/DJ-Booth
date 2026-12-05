@@ -62,6 +62,8 @@ Things to think about when choosing components
 - In a PCB, a pull-up resistor holds a signal line at a defined high voltage when nothing else is driving it, preventing the input from “floating” unpredictably. For example, with a button connected to ground, the input reads high when the button is open and low when it is pressed.
 # Accelerometer 
 - INT pin is to tell to the microcontroller that a change in movement has been detected.
+# Programming support
+- For the debugger which is the tool that is needed to add programs to the PCB there needs to be a support on the PCB itself to use the debugger.
 
 
 
