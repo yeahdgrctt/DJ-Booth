@@ -53,6 +53,7 @@ Things to think about when choosing components
 # Microcontroller
 - To control the brightness of the LED 
 - Need PWM moderation
+- Developer board
 # Net-label
 - This is to connect to lines across the schematic without drawing a super long line.
 - Useful for keeping schematic organized and nice.
