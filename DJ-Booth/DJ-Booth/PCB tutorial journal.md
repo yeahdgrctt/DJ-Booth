@@ -64,6 +64,8 @@ Things to think about when choosing components
 - INT pin is to tell to the microcontroller that a change in movement has been detected.
 # Programming support
 - For the debugger which is the tool that is needed to add programs to the PCB there needs to be a support on the PCB itself to use the debugger.
+# Push button
+- Need to figure out how to debounce the signal. If there is no debounce the signal is a mess, but with it the signal is clear.
 
 
 
