@@ -68,6 +68,8 @@ Things to think about when choosing components
 - For the debugger which is the tool that is needed to add programs to the PCB there needs to be a support on the PCB itself to use the debugger.
 # Push button
 - Need to figure out how to debounce the signal. If there is no debounce the signal is a mess, but with it the signal is clear.
+# Routing
+- want the connected components to be close to each other to limit loss over distance.
 
 
 
