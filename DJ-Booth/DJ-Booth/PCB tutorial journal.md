@@ -55,7 +55,9 @@ Things to think about when choosing components
 - Need PWM moderation
 - Developer board
 - Evaluation board
-- May need resistors between some pins and other things to avoid current problems
+- Gate resistor 
+	- May need resistors between some pins and other things to avoid current problems
+	- How 
 # Net-label
 - This is to connect to lines across the schematic without drawing a super long line.
 - Useful for keeping schematic organized and nice.
@@ -78,5 +80,6 @@ Things to think about when choosing components
 	- maximum output current
 # Voltage dropout
 - occurs when the input voltage gets to close to the output voltage.
+
 
 
