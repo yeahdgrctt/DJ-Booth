@@ -75,4 +75,6 @@ Things to think about when choosing components
 - Two important parameters
 	- maximum input voltage
 	- maximum output current
+# Voltage dropout
+- occurs when the input voltage gets to close to the output voltage.
 
