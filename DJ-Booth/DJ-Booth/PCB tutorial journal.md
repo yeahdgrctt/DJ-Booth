@@ -71,6 +71,6 @@ Things to think about when choosing components
 # Routing
 - want the connected components to be close to each other to limit loss over distance.
 - Watch out for some components having metal bottom when placing components underneath.
-
-
+# Power supply
+- Two important paramet
 
