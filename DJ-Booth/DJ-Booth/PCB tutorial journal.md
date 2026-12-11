@@ -70,7 +70,7 @@ Things to think about when choosing components
 - Need to figure out how to debounce the signal. If there is no debounce the signal is a mess, but with it the signal is clear.
 # Routing
 - want the connected components to be close to each other to limit loss over distance.
-- Watch out for some componetns having metal bottom when placing 
+- Watch out for some components having metal bottom when placing components underneath.
 
 
 
