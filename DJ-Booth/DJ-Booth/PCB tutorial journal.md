@@ -22,6 +22,9 @@ Things to think about when choosing components
 - Forward current
 # Voltage regulator
 - Maintains a constant output voltage.
+- Two important parameters
+	- maximum input voltage
+	- maximum output current
 # Capacitor
 - A capacitor temporarily stores electrical energy in an electric field and releases it when needed, acting like a short-term battery in circuits. It smooths voltage, filters signals, and provides quick bursts of power in devices like camera flashes and power supplies. It is a quality of life update basically for the voltage
 - Used to decouple which smooths voltage
@@ -74,10 +77,6 @@ Things to think about when choosing components
 # Routing
 - want the connected components to be close to each other to limit loss over distance.
 - Watch out for some components having metal bottom when placing components underneath.
-# Power supply
-- Two important parameters
-	- maximum input voltage
-	- maximum output current
 # Voltage dropout
 - occurs when the input voltage gets to close to the output voltage.
 # Pulldown resistors
