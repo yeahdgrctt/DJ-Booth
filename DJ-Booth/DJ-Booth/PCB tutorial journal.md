@@ -81,7 +81,8 @@ Things to think about when choosing components
 # Voltage dropout
 - occurs when the input voltage gets to close to the output voltage.
 # Pulldown resistors
-
+- limits current
+- 10kohms
 
 
 
