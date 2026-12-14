@@ -80,6 +80,8 @@ Things to think about when choosing components
 	- maximum output current
 # Voltage dropout
 - occurs when the input voltage gets to close to the output voltage.
+# Pulldown resistors
+
 
 
 
