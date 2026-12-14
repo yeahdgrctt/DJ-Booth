@@ -25,6 +25,7 @@ Things to think about when choosing components
 - Two important parameters
 	- maximum input voltage
 	- maximum output current
+	- What current does it consume from the power supply?
 # Capacitor
 - A capacitor temporarily stores electrical energy in an electric field and releases it when needed, acting like a short-term battery in circuits. It smooths voltage, filters signals, and provides quick bursts of power in devices like camera flashes and power supplies. It is a quality of life update basically for the voltage
 - Used to decouple which smooths voltage
