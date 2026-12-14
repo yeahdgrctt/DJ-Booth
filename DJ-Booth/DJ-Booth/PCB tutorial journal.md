@@ -84,6 +84,7 @@ Things to think about when choosing components
 - limits current
 - 10kohms
 # Header
+# Dropout voltage
 
 
 
