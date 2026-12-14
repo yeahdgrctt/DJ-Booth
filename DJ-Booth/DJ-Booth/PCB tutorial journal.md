@@ -83,6 +83,7 @@ Things to think about when choosing components
 # Pulldown resistors
 - limits current
 - 10kohms
+# Header
 
 
 
