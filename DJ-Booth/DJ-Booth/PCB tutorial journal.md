@@ -85,6 +85,7 @@ Things to think about when choosing components
 - 10kohms
 # Header
 # Dropout voltage
+- Minimum voltage required across the regulator to make it work properly.
 
 
 
