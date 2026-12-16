@@ -1,0 +1,1 @@
+- Check design -> rules for seeing if what you made is compatible with the printing company.
