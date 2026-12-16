@@ -28,7 +28,7 @@ Things to think about when choosing components
 	- What current does it consume from the power supply?
 	- The heat, it can get very hot
 	- If difference between output voltage and input voltage is high I should think about the heat dissipation.
-- To calculate the power dissipated as heat $Voltage across regulator*Current$$
+- To calculate the power dissipated as heat $$Voltage across_regulator*Current$$
 - 
 # Capacitor
 - A capacitor temporarily stores electrical energy in an electric field and releases it when needed, acting like a short-term battery in circuits. It smooths voltage, filters signals, and provides quick bursts of power in devices like camera flashes and power supplies. It is a quality of life update basically for the voltage
