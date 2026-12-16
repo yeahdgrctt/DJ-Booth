@@ -26,7 +26,8 @@ Things to think about when choosing components
 	- maximum input voltage
 	- maximum output current
 	- What current does it consume from the power supply?
-	- The heat
+	- The heat, it can get very hot
+	- If difference between output voltage and input voltage is high I should think about the heat dissapation
 # Capacitor
 - A capacitor temporarily stores electrical energy in an electric field and releases it when needed, acting like a short-term battery in circuits. It smooths voltage, filters signals, and provides quick bursts of power in devices like camera flashes and power supplies. It is a quality of life update basically for the voltage
 - Used to decouple which smooths voltage
