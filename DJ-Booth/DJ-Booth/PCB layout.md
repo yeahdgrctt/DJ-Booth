@@ -1,3 +1,3 @@
 - Check design -> design rule for seeing if what you made is compatible with the printing company.
 - Do not place the via's too close to the wire.
-- Use vias to conn
+- Use vias to connect wires through multiple layers
