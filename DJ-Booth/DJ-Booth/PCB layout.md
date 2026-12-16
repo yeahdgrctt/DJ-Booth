@@ -2,3 +2,4 @@
 - Do not place the via's too close to the wire.
 - Use vias to connect wires through multiple layers
 - Use inner ground layer to connect ground.
+	Use a copper regio 
