@@ -1,1 +1,1 @@
-- Check design -> rules for seeing if what you made is compatible with the printing company.
+- Check design -> design rule for seeing if what you made is compatible with the printing company.
