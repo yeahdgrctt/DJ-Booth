@@ -1,0 +1,9 @@
+{
+  "id": "studyloop-fresh",
+  "name": "StudyLoop (fresh)",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "Minimal FSRS review loop.",
+  "author": "you",
+  "isDesktopOnly": false
+}
