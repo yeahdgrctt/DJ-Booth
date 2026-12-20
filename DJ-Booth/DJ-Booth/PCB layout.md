@@ -6,3 +6,4 @@
 - May want to use multiple vias for important power delivery.
 - Use via's in a line to save space for tracks.
 - Do not connect multiple objects to one via if possible for ground and power plane.
+	 - each power pin should have their own via
