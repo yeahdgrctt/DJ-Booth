@@ -7,4 +7,4 @@
 - Use via's in a line to save space for tracks.
 - Do not connect multiple objects to one via if possible for ground and power plane.
 	 - each power pin should have their own via
-- Pre
+- Press 'h' when clicking pin to see what other things it can route with.
