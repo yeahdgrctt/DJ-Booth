@@ -5,4 +5,4 @@
 	Use a copper region to create a ground net region where all ground via's will be connected to ground easily. 
 - May want to use multiple vias for important power delivery.
 - Use via's in a line to save space for tracks.
-- Do not connect multiple objects to one via if possible for gro
+- Do not connect multiple objects to one via if possible for ground and power plane.
