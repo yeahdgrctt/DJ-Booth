@@ -1,8 +1,8 @@
 {
   "lightStyle": "minimal-light-white",
-  "darkStyle": "minimal-dark-tonal",
+  "darkStyle": "minimal-dark-black",
   "lightScheme": "minimal-gruvbox-light",
-  "darkScheme": "minimal-everforest-dark",
+  "darkScheme": "minimal-solarized-dark",
   "lineHeight": 1.5,
   "lineWidth": 40,
   "lineWidthWide": 50,

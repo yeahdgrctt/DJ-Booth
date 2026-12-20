@@ -454,7 +454,7 @@
   "viewTypeSettings": {},
   "appearanceByStyle": {
     "top": {
-      "toolbarBackgroundColor": "#DBB6C1",
+      "toolbarBackgroundColor": "#000000",
       "toolbarIconColor": "#6B7280",
       "toolbarIconSize": 16,
       "aestheticStyle": "custom"
@@ -478,7 +478,7 @@
       "aestheticStyle": "default"
     }
   },
-  "toolbarBackgroundColor": "#DBB6C1",
+  "toolbarBackgroundColor": "#000000",
   "toolbarIconColor": "#6B7280",
   "toolbarIconSize": 16,
   "useCurrentLineForRegex": false,
