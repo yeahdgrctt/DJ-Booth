@@ -4,3 +4,4 @@
 - Use inner ground layer to connect ground.
 	Use a copper region to create a ground net region where all ground via's will be connected to ground easily. 
 - May want to use multiple vias for important power delivery.
+- 
