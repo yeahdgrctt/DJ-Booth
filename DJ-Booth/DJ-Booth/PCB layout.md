@@ -8,4 +8,4 @@
 - Do not connect multiple objects to one via if possible for ground and power plane.
 	 - each power pin should have their own via
 - Press 'h' when clicking pin to see what other things it can route with.
-- The wiring is like a puzzle, you have to make sure that if you make a track that it doesn't affect other tracks. (AKA. make sure that it doesn't cut of other tracks from)
+- The wiring is like a puzzle, you have to make sure that if you make a track that it doesn't affect other tracks. (AKA. make sure that it doesn't cut of other tracks from reaching places that they need to).
