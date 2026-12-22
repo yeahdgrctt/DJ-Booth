@@ -20,8 +20,21 @@
               "icon": "lucide-file",
               "title": "PCB layout"
             }
+          },
+          {
+            "id": "edf8b462e8c56d16",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Excalidraw/Drawing 2026-12-22 13.10.12.excalidraw.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "Drawing 2026-12-22 13.10.12.excalidraw"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -189,9 +202,19 @@
               "icon": "lucide-ghost",
               "title": "review-queue-list-view"
             }
+          },
+          {
+            "id": "eeb9fe2f9dbcc979",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw-sidepanel",
+              "state": {},
+              "icon": "excalidraw-icon",
+              "title": "Excalidraw Sidepanel"
+            }
           }
         ],
-        "currentTab": 6
+        "currentTab": 7
       }
     ],
     "direction": "horizontal",
@@ -219,9 +242,11 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "9ec3b25f0f88648b",
+  "active": "edf8b462e8c56d16",
   "lastOpenFiles": [
     "DJ-Booth/PCB layout.md",
+    "Excalidraw/Drawing 2026-12-22 13.10.12.excalidraw.md",
+    "Excalidraw",
     "DJ-Booth/PCB tutorial journal.md",
     "Screenshot 2026-12-01 231330.png",
     "DJ-Booth",
