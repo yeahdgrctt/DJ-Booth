@@ -15,3 +15,4 @@
 - Think about the PCB noise
 	- Unwanted electrical signals that disrupt the circuit or other components.
 		- Such as the interrupt feature picking up noise and feeding the microcontroller the wrong data. 
+- when improving the circuit sl
