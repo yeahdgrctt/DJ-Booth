@@ -11,3 +11,4 @@
 - The wiring is like a puzzle, you have to make sure that if you make a track that it doesn't affect other tracks. (AKA. make sure that it doesn't cut of other tracks from reaching places that they need to).
 - Use multiple layers to connect pins and to save space.
 	- Example: Use layer 2 for long distance then place a via and use layer 3 to finish connecting. 
+- Don't route traces close to the wall.
