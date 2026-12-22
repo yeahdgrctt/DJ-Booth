@@ -12,3 +12,5 @@
 - Use multiple layers to connect pins and to save space.
 	- Example: Use layer 2 for long distance then place a via and use layer 3 to finish connecting. 
 - Don't route traces close to the wall.
+- Think about the PCB noise
+	- 
