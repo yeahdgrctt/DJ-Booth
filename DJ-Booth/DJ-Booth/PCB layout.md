@@ -13,4 +13,5 @@
 	- Example: Use layer 2 for long distance then place a via and use layer 3 to finish connecting. 
 - Don't route traces close to the wall.
 - Think about the PCB noise
-	- 
+	- Unwanted electrical signals that disrupt the circuit or other components.
+		- Such as the interrupt feature picking up noise and feeding the microcontroller the wrong data. 
