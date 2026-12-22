@@ -25,12 +25,14 @@
             "id": "edf8b462e8c56d16",
             "type": "leaf",
             "state": {
-              "type": "excalidraw",
+              "type": "markdown",
               "state": {
-                "file": "Excalidraw/Drawing 2026-12-22 13.10.12.excalidraw.md"
+                "file": "DJ-Booth/PCB tutorial journal.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "excalidraw-icon",
-              "title": "Drawing 2026-12-22 13.10.12.excalidraw"
+              "icon": "lucide-file",
+              "title": "PCB tutorial journal"
             }
           }
         ],
@@ -244,14 +246,14 @@
   },
   "active": "edf8b462e8c56d16",
   "lastOpenFiles": [
-    "DJ-Booth/PCB layout.md",
-    "Excalidraw/Drawing 2026-12-22 13.10.12.excalidraw.md",
-    "Excalidraw",
+    "PCB tutorial journal.md",
     "DJ-Booth/PCB tutorial journal.md",
+    "DJ-Booth/PCB layout.md",
+    "DJ-Booth/Excalidraw/Drawing 2026-12-22 13.10.12.excalidraw.md",
+    "DJ-Booth/Excalidraw",
     "Screenshot 2026-12-01 231330.png",
     "DJ-Booth",
     "DJ-Booth",
-    "PCB tutorial journal.md",
     "fff.md",
     "DJ-Booth/README.md",
     "Welcome.md",
