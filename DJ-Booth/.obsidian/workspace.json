@@ -15,26 +15,16 @@
               "state": {
                 "file": "DJ-Booth/PCB layout.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "PCB layout"
             }
-          },
-          {
-            "id": "edf8b462e8c56d16",
-            "type": "leaf",
-            "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "DJ-Booth/Excalidraw/Drawing 2026-12-22 13.10.12.excalidraw.md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "Drawing 2026-12-22 13.10.12.excalidraw"
-            }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -242,12 +232,12 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "edf8b462e8c56d16",
+  "active": "d5a96049bc994d84",
   "lastOpenFiles": [
+    "DJ-Booth/Excalidraw/Drawing 2026-12-22 13.10.12.excalidraw.md",
     "DJ-Booth/PCB layout.md",
     "DJ-Booth/PCB tutorial journal.md",
     "PCB tutorial journal.md",
-    "DJ-Booth/Excalidraw/Drawing 2026-12-22 13.10.12.excalidraw.md",
     "DJ-Booth/Excalidraw",
     "Screenshot 2026-12-01 231330.png",
     "DJ-Booth",
