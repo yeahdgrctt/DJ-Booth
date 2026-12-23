@@ -18,4 +18,4 @@
 - when improving the circuit make it look better so you can recognize the tracks when you have the PCB in person and make it so they are spaced out to stop interference.
 - Thicker tracks reduce resistance
 - Power and ground tracks wider because you want current to go through.
-- I could add a copper area to p
+- I could add a copper area for an area where the voltage is the same.
