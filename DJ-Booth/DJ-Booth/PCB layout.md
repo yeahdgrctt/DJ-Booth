@@ -17,3 +17,4 @@
 		- Such as the interrupt feature picking up noise and feeding the microcontroller the wrong data. 
 - when improving the circuit make it look better so you can recognize the tracks when you have the PCB in person and make it so they are spaced out to stop interference.
 - Thicker tracks reduce resistance
+- Power and ground con
