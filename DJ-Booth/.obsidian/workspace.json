@@ -4,19 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "4ac69a4a6db07707",
+        "id": "1aec2aa8ea470b33",
         "type": "tabs",
         "children": [
           {
-            "id": "d5a96049bc994d84",
+            "id": "15fb3d5e8aa21a97",
             "type": "leaf",
             "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "DJ-Booth/Excalidraw/Drawing 2026-12-22 13.10.12.excalidraw.md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "Drawing 2026-12-22 13.10.12.excalidraw"
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
             }
           }
         ]
@@ -227,10 +225,10 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "d5a96049bc994d84",
+  "active": "9ec3b25f0f88648b",
   "lastOpenFiles": [
-    "DJ-Booth/draw.md",
     "DJ-Booth/Excalidraw/Drawing 2026-12-22 13.10.12.excalidraw.md",
+    "DJ-Booth/draw.md",
     "DJ-Booth/PCB layout.md",
     "DJ-Booth/PCB tutorial journal.md",
     "PCB tutorial journal.md",
