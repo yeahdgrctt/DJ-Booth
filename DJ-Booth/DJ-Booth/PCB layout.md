@@ -19,3 +19,4 @@
 - Thicker tracks reduce resistance
 - Power and ground tracks wider because you want current to go through.
 - I could add a copper area to make it so that there is dissipation
+![[DJ-Booth/Excalidraw/Drawing 2026-12-22 13.10.12.excalidraw]]
