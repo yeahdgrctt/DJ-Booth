@@ -23,4 +23,5 @@
 - A wide copper area in a layer dedicated for a specific purpose.
 - reduces heat and resistance.
 - Ground planes are neighbor planes to signal planes.
+	- if the ground plane is close then there will be small fields around the  
 
