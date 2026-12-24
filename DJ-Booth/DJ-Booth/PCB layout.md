@@ -21,4 +21,4 @@
 - I could add a copper area to make it so that there is dissipation
 # Power planes
 - A wide copper area in a layer dedicated for a specific purpose.
-- reduces heat 
+- reduces heat and resistance.
