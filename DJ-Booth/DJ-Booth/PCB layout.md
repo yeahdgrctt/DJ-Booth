@@ -19,3 +19,5 @@
 - Thicker tracks reduce resistance
 - Power and ground tracks wider because you want current to go through.
 - I could add a copper area to make it so that there is dissipation
+# Power planes
+- 
