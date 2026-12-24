@@ -25,4 +25,6 @@
 - Ground planes are neighbor planes to signal planes.
 	- if the ground plane is close then there will be small fields around the signal plane tracks but if it is far the fields are bigger. Which is a problem since other tracks can pick up the fields.
 - To adjust power plane order you can 
+# Impedance
+- 
 
